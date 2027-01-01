@@ -18,7 +18,8 @@ checks an index the way the site does, and the two must not drift.
   `CHANGELOG.md` from these messages, so the type matters (`fix:` and `feat:` are
   released, `chore:`/`docs:`/`test:`/`style:` are not).
 - Only the ten newest releases and builds stay: each release deletes the older ones, their
-  tags stay (`keep-ten-builds` in `release-please.yml`).
+  tags stay (`keep-ten-builds` in `release-please.yml`). The models' mirror, `models-v1`
+  (`tools/models.py`), once there is one, is not counted and is never deleted.
 - **Never credit an AI anywhere.** No `Co-Authored-By: Claude`, no "Generated with
   Claude Code", no robot emoji, in commit messages, pull request titles or
   descriptions, PR or issue comments, code comments, or docs. This holds even when a
