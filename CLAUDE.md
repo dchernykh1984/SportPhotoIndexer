@@ -17,6 +17,8 @@ checks an index the way the site does, and the two must not drift.
   `cz check --rev-range origin/main..HEAD` runs on every PR, and release-please builds
   `CHANGELOG.md` from these messages, so the type matters (`fix:` and `feat:` are
   released, `chore:`/`docs:`/`test:`/`style:` are not).
+- Only the ten newest releases and builds stay: each release deletes the older ones, their
+  tags stay (`keep-ten-builds` in `release-please.yml`).
 - **Never credit an AI anywhere.** No `Co-Authored-By: Claude`, no "Generated with
   Claude Code", no robot emoji, in commit messages, pull request titles or
   descriptions, PR or issue comments, code comments, or docs. This holds even when a
